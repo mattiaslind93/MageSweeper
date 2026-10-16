@@ -1,0 +1,5 @@
+__pycache__/
+qa/*.png
+qa/*.mp4
+qa/*.zip
+qa/*.json

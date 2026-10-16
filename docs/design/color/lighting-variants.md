@@ -1,0 +1,42 @@
+# Ljusvarianter 2026-09-23
+
+Genererade konceptbilder med inbyggda image_gen, inte skärmdumpar från spelmotorn. Fokus: riktat ljus, färgade skuggor och överlappande miljöplan. Kamerablockout och ekorrans proportioner används som referenser. Rutantal och spelregler är illustrativa; bilderna har inte exakt 9x9 och är inte speltestade. Hattfärg varierar mot lila i den turkosa bilden.
+
+## 06-solglantan
+
+Fil: ../concepts/06-solglantan.png
+
+Miljöreferens: /Users/mattiaslind/Downloads/babcb56c91b58bd0f4a2908347ee38f7.jpg
+
+Prompt:
+
+Use case: stylized-concept. Make ONE portrait gameplay concept screenshot for MageSweeper, a painterly forest minesweeper game, not a collage. Input 1 defines CAMERA geometry ONLY: overhead three-quarter view looking down, rectangular ground board appearing as a symmetric trapezoid with horizontal rear edge at y32%, front edge at y78%, x1..99% foreground and x19..81% rear. No horizon or sky, no diamond isometric rotation. Large ancient sleepy tree behind board, trunk cropped by top edge. Input 2 defines squirrel witch identity and EXACT exaggerated big-head tiny-body proportions, enormous S-shaped tail, oversized crooked pointed hat, cape and tall wood staff holding luminous stone; recolor hat and cape indigo, lining cream, fur copper-orange, magic mint. Character small at lower-left of playing field, about 18% image height, not a foreground portrait. Input 3 ONLY for environmental palette, lighting and broad painterly shapes, never its composition or characters.
+A clear 9x9 minesweeper board integrated into earth of forest clearing, little stylized piles of leaves cover unrevealed cells; a patch of revealed lighter soil cells in lower left contains clean readable small 1,2,3 numerals; 2 mint wisps mark cells. Continuous level playing surface, depth around perimeter from roots, mossy rocks, banks and overlapping foliage. Board is main gameplay subject. Minimal small pause icon top-left and potion icon top-right.
+Art direction: hand-painted stylized game, simple bold shapes, selective broad gouache brush texture, sculpted planes and beautiful saturated colored light/shadow. No photorealism, no smooth generic 3D, no noisy microtexture. Strong atmospheric separation, near-black foreground foliage framing corners, midground readable board, softer cooler background trunks. Break uniform midtones with coherent large cast shadow shapes and selective pools of light; preserve digit contrast even in shade. Character indigo against warmer lit earth and bright orange tail against cooler shadows. Do not blanket entire frame with brown fog. No titles, watermark or comparison labels.
+LIGHT VARIANT: Fresh magical sunlit moss forest. Strong diagonal yellow-green sunlight from upper left through canopy; rich blue-green and deep navy shade, golden lime moss edges, warm ochre leaf piles. A warm light pool runs across part of the board and catches squirrel cheek and tail; shadowed board remains legible. Layered teal haze beyond tree. Light beams selective, no bloom wash.
+
+## 07-turkosskogen
+
+Fil: ../concepts/07-turkosskogen.png
+
+Miljöreferens: /Users/mattiaslind/Downloads/186c3c14984f1c15386a35d808fe329a.jpg
+
+Prompt:
+
+Use case: stylized-concept. Make ONE portrait gameplay concept screenshot for MageSweeper, a painterly forest minesweeper game, not a collage. Input 1 defines CAMERA geometry ONLY: overhead three-quarter view looking down, rectangular ground board appearing as a symmetric trapezoid with horizontal rear edge at y32%, front edge at y78%, x1..99% foreground and x19..81% rear. No horizon or sky, no diamond isometric rotation. Large ancient sleepy tree behind board, trunk cropped by top edge. Input 2 defines squirrel witch identity and EXACT exaggerated big-head tiny-body proportions, enormous S-shaped tail, oversized crooked pointed hat, cape and tall wood staff holding luminous stone; recolor hat and cape indigo, lining cream, fur copper-orange, magic mint. Character small at lower-left of playing field, about 18% image height, not a foreground portrait. Input 3 ONLY for environmental palette, lighting and broad painterly shapes, never its composition or characters.
+A clear 9x9 minesweeper board integrated into earth of forest clearing, little stylized piles of leaves cover unrevealed cells; a patch of revealed lighter soil cells in lower left contains clean readable small 1,2,3 numerals; 2 mint wisps mark cells. Continuous level playing surface, depth around perimeter from roots, mossy rocks, banks and overlapping foliage. Board is main gameplay subject. Minimal small pause icon top-left and potion icon top-right.
+Art direction: hand-painted stylized game, simple bold shapes, selective broad gouache brush texture, sculpted planes and beautiful saturated colored light/shadow. No photorealism, no smooth generic 3D, no noisy microtexture. Strong atmospheric separation, near-black foreground foliage framing corners, midground readable board, softer cooler background trunks. Break uniform midtones with coherent large cast shadow shapes and selective pools of light; preserve digit contrast even in shade. Character indigo against warmer lit earth and bright orange tail against cooler shadows. Do not blanket entire frame with brown fog. No titles, watermark or comparison labels.
+LIGHT VARIANT: Dramatic rich petrol/teal enchanted forest after rain, inspired by turquoise storms and mustard golden highlights. Cool blue-green shadow masses and muted seafoam back haze, amber shaft of broken sunshine lighting board center and copper squirrel tail. Rust and ochre leaf heaps above cool earth, dark teal roots with clear warm top planes. Mint staff a crisp small glow. Strong value grouping, cinematic yet friendly, tactile large paint shapes.
+
+## 08-kvallsljus
+
+Fil: ../concepts/08-kvallsljus.png
+
+Miljöreferens: /Users/mattiaslind/Downloads/51d61aebcdea72607ccc2c9c821e0d60.jpg
+
+Prompt:
+
+Use case: stylized-concept. Make ONE portrait gameplay concept screenshot for MageSweeper, a painterly forest minesweeper game, not a collage. Input 1 defines CAMERA geometry ONLY: overhead three-quarter view looking down, rectangular ground board appearing as a symmetric trapezoid with horizontal rear edge at y32%, front edge at y78%, x1..99% foreground and x19..81% rear. No horizon or sky, no diamond isometric rotation. Large ancient sleepy tree behind board, trunk cropped by top edge. Input 2 defines squirrel witch identity and EXACT exaggerated big-head tiny-body proportions, enormous S-shaped tail, oversized crooked pointed hat, cape and tall wood staff holding luminous stone; recolor hat and cape indigo, lining cream, fur copper-orange, magic mint. Character small at lower-left of playing field, about 18% image height, not a foreground portrait. Input 3 ONLY for environmental palette, lighting and broad painterly shapes, never its composition or characters.
+A clear 9x9 minesweeper board integrated into earth of forest clearing, little stylized piles of leaves cover unrevealed cells; a patch of revealed lighter soil cells in lower left contains clean readable small 1,2,3 numerals; 2 mint wisps mark cells. Continuous level playing surface, depth around perimeter from roots, mossy rocks, banks and overlapping foliage. Board is main gameplay subject. Minimal small pause icon top-left and potion icon top-right.
+Art direction: hand-painted stylized game, simple bold shapes, selective broad gouache brush texture, sculpted planes and beautiful saturated colored light/shadow. No photorealism, no smooth generic 3D, no noisy microtexture. Strong atmospheric separation, near-black foreground foliage framing corners, midground readable board, softer cooler background trunks. Break uniform midtones with coherent large cast shadow shapes and selective pools of light; preserve digit contrast even in shade. Character indigo against warmer lit earth and bright orange tail against cooler shadows. Do not blanket entire frame with brown fog. No titles, watermark or comparison labels.
+LIGHT VARIANT: Luminous late afternoon woodland. Honey-peach upper background light, muted olive foliage, rich violet-blue and indigo shadows. Warm golden side light from upper right rakes across leaf piles and roots, long soft-edged tree shadows across the board. Pale apricot bounce on revealed earth, copper tail with glowing edge and indigo costume distinct. Dark blue-green foreground pines frame scene. Clear painterly planes, retain vibrant color rather than sepia brown wash.

@@ -1,0 +1,91 @@
+{
+  "source": "/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper/model/master/v002/MageSweeper_Master_6x8_v002.blend",
+  "source_sha256": "9a76755abc77228cf51ead21f4e4617d213d7c94fad550bcd57a0fd436b09edc",
+  "assets": [
+    {
+      "asset": "hero_tree_refined",
+      "triangles_before": 17999,
+      "triangles_after": 14000,
+      "bytes": 6692304
+    },
+    {
+      "asset": "background_tree",
+      "triangles_before": 6000,
+      "triangles_after": 1600,
+      "bytes": 1447916
+    },
+    {
+      "asset": "rock_a",
+      "triangles_before": 3000,
+      "triangles_after": 1399,
+      "bytes": 1262004
+    },
+    {
+      "asset": "rock_b",
+      "triangles_before": 3000,
+      "triangles_after": 1400,
+      "bytes": 611604
+    },
+    {
+      "asset": "rock_c",
+      "triangles_before": 259,
+      "triangles_after": 259,
+      "bytes": 887692
+    },
+    {
+      "asset": "root",
+      "triangles_before": 4500,
+      "triangles_after": 2200,
+      "bytes": 1981696
+    },
+    {
+      "asset": "leaf",
+      "triangles_before": 320,
+      "triangles_after": 120,
+      "bytes": 294588
+    },
+    {
+      "asset": "bush",
+      "triangles_before": 5500,
+      "triangles_after": 1400,
+      "bytes": 1734700
+    },
+    {
+      "asset": "herbs",
+      "triangles_before": 2500,
+      "triangles_after": 650,
+      "bytes": 418804
+    },
+    {
+      "asset": "branch",
+      "triangles_before": 2500,
+      "triangles_after": 850,
+      "bytes": 1536128
+    },
+    {
+      "asset": "fungus",
+      "triangles_before": 1400,
+      "triangles_after": 699,
+      "bytes": 329252
+    },
+    {
+      "asset": "berries",
+      "triangles_before": 1800,
+      "triangles_after": 700,
+      "bytes": 345760
+    },
+    {
+      "asset": "authored_roots",
+      "triangles_before": 5940,
+      "triangles_after": 5000,
+      "bytes": 123576
+    },
+    {
+      "asset": "authored_root_arch",
+      "triangles_before": 888,
+      "triangles_after": 888,
+      "bytes": 16912
+    }
+  ],
+  "source_unchanged": true
+}
