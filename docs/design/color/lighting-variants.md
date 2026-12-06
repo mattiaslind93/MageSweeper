@@ -6,7 +6,7 @@ Genererade konceptbilder med inbyggda image_gen, inte skärmdumpar från spelmot
 
 Fil: ../concepts/06-solglantan.png
 
-Miljöreferens: /Users/mattiaslind/Downloads/babcb56c91b58bd0f4a2908347ee38f7.jpg
+Miljöreferens: downloads/babcb56c91b58bd0f4a2908347ee38f7.jpg
 
 Prompt:
 
@@ -19,7 +19,7 @@ LIGHT VARIANT: Fresh magical sunlit moss forest. Strong diagonal yellow-green su
 
 Fil: ../concepts/07-turkosskogen.png
 
-Miljöreferens: /Users/mattiaslind/Downloads/186c3c14984f1c15386a35d808fe329a.jpg
+Miljöreferens: downloads/186c3c14984f1c15386a35d808fe329a.jpg
 
 Prompt:
 
@@ -32,7 +32,7 @@ LIGHT VARIANT: Dramatic rich petrol/teal enchanted forest after rain, inspired b
 
 Fil: ../concepts/08-kvallsljus.png
 
-Miljöreferens: /Users/mattiaslind/Downloads/51d61aebcdea72607ccc2c9c821e0d60.jpg
+Miljöreferens: downloads/51d61aebcdea72607ccc2c9c821e0d60.jpg
 
 Prompt:
 

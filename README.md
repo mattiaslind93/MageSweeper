@@ -1,14 +1,13 @@
-# MageSweeper — spelbar Godot-prototyp
+# MageSweeper
+
+Work in progress. This is a playable Godot prototype, not a finished game.
 
 En liten ekorrhäxa röjer en höstglänta med klassisk Minesweeper-logik. **Startscenen använder nu målade 2D-sprites i en perspektivisk 3D-värld**: kameran och objektens verkliga avstånd ger parallax, medan skog, löv, stenar, häxa och magi är illustrationer. Inga externa kodberoenden, nätverksfunktioner eller konton i spelet.
 
-## Öppna och spela
+## Open and play
 
-- Projekt: `/Users/mattiaslind/Documents/GItHub/MageSweeper/project.godot`
-- Använd **Godot 4.7.2**, installerad i `/Users/mattiaslind/Applications/Godot-4.7.2.app`.
-- Importera `project.godot` i den versionen, öppna projektet och tryck **F5**.
-- Alternativt dubbelklicka `tools/play.command` för att starta spelet direkt.
-- Den äldre `/Applications/Godot.app` är kvar och har inte ersatts. Undvik att dubbelklicka projektfilen om macOS då väljer den äldre versionen.
+- Open `project.godot` in **Godot 4.7.2** and press **F5**.
+- On macOS, `tools/play.command` can start the game if `GODOT_BIN` points at your Godot 4.7.2 executable.
 
 ## Kontroller och regler
 
@@ -93,3 +92,7 @@ Uppåtpanoreringen når så långt att trädets fot kan placeras vid mitten av h
 Vid en rotträff återanvänds **samma lövobjekt som täcker rutorna**. Röjda rutors löv börjar ovanför sin respektive ruta, fladdrar ner och stannar på sin sparade lokala position, rotation och skala. Löv på redan täckta rutor ligger kvar. Siffror och ingredienser döljs när täckningen landar. Inga engångspartiklar används för återställningens lövregn.
 
 Nästa rundas dolda regler skapas först efter att alla löv har landat. Kameran och häxan behåller sina positioner. Explicit **Börja om** återställer fortfarande vyn. Egna `covered_model`-scener återanvänds på samma sätt; deras rot faller som en sammanhållen lövgrupp. Standardhögarna använder 15 separata löv som ritas gemensamt via MultiMesh och fladdrar individuellt.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

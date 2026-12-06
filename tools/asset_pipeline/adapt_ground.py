@@ -1,6 +1,7 @@
+import os
 import bpy,json
 from pathlib import Path
-B=Path('/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper/incoming/ai_assets_v002');F=B/'ground_refined'
+B=Path(os.environ['MAGESWEEPER_PIPELINE']) / 'incoming/ai_assets_v002';F=B/'ground_refined'
 bpy.ops.import_scene.gltf(filepath=str(F/'model.glb'))
 o=next(o for o in bpy.context.selected_objects if o.type=='MESH');bpy.context.view_layer.objects.active=o
 height=max(v.co.z for v in o.data.vertices)

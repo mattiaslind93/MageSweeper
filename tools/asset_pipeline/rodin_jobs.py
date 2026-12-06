@@ -1,9 +1,10 @@
+import os
 """Explicit image-to-Rodin asset jobs. Never automatically resubmit a recorded job."""
 import sys,json,base64,argparse,urllib.request,urllib.error,urllib.parse
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from fal_api import load_key,NoRedirect
-BASE=Path('/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper/incoming/ai_assets_v002')
+BASE=Path(os.environ['MAGESWEEPER_PIPELINE']) / 'incoming/ai_assets_v002'
 MODEL='fal-ai/hyper3d/rodin/v2.5'
 def api(url,payload=None):
  if urllib.parse.urlparse(url).hostname!='queue.fal.run':raise ValueError('Unexpected API host')

@@ -1,6 +1,7 @@
+import os
 from pathlib import Path
 import json,hashlib
-BASE=Path('/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper');A=BASE/'incoming/ai_assets_v002'
+BASE=Path(os.environ['MAGESWEEPER_PIPELINE']);A=BASE/'incoming/ai_assets_v002'
 briefs={
 'rock_a':'Squat rounded asymmetrical blue-grey granite boulder, broad low dome, chipped corner, painted facets, sparse ochre lichen and muted moss in two crevices.',
 'rock_b':'Upright irregular blue-grey granite boulder, taller than wide, tapering angular silhouette, broad weather-worn planes, sparse ochre lichen, one deep diagonal crack.',

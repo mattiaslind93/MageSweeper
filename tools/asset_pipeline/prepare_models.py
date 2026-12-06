@@ -1,14 +1,15 @@
+import os
 import bpy,sys,json,math
 from pathlib import Path
 from mathutils import Vector,Matrix
-BASE=Path('/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper/incoming/ai_assets_v002')
+BASE=Path(os.environ['MAGESWEEPER_PIPELINE']) / 'incoming/ai_assets_v002'
 TARGET={'rock_a':3000,'rock_b':3000,'rock_c':22000,'hero_tree':18000,'background_tree':6000,'ground':8000,'root':4500,'leaf':320,'bush':5500,'fungus':1400,'herbs':2500,'branch':2500,'berries':1800}
 TARGET.update({'hero_tree_refined':18000,'ground_refined':8000})
 args=[a for a in sys.argv[sys.argv.index('--')+1:] if a!='--force'] if '--' in sys.argv else list(TARGET)
 for name in args:
  folder=BASE/name
  raw=folder/'raw.glb'
- if not raw.exists():raw=Path('/Users/mattiaslind/Documents/GItHub/MageSweeper/build/fal/source_downloads_v002')/(name+'_raw.glb')
+ if not raw.exists():raw=Path(os.environ.get('MAGESWEEPER_ROOT', '.')) / 'build/fal/source_downloads_v002'/(name+'_raw.glb')
  if not raw.exists():continue
  if (folder/'model.glb').exists() and '--force' not in sys.argv:print(name,'already prepared');continue
  bpy.ops.wm.read_factory_settings(use_empty=True)

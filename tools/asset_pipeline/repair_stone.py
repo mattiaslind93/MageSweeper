@@ -1,6 +1,7 @@
+import os
 import bpy,bmesh,json
 from pathlib import Path
-A=Path('/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper/incoming/ai_assets_v002')
+A=Path(os.environ['MAGESWEEPER_PIPELINE']) / 'incoming/ai_assets_v002'
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(A/'rock_c/model.glb'));o=bpy.context.selected_objects[0];bpy.context.view_layer.objects.active=o
 bm=bmesh.new();bm.from_mesh(o.data);result=bmesh.ops.convex_hull(bm,input=list(bm.verts),use_existing_faces=False)
