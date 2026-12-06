@@ -170,7 +170,7 @@ Loggar: `build/autumn-all-checks.log`, `build/autumn-export-pack.log`,
 `tools/export-ios.command` skapar en ny exportmapp varje gång. Spelresurserna i det exporterade Xcode-projektet är en ögonblicksbild; exportera igen efter kod- eller grafikändringar.
 
 Byggloggar från denna körning finns även i:
-`/Users/mattiaslind/Documents/Codex/2026-09-23/referenced-chatgpt-conversation-this-is-an/work/`
+`(local work directory, path omitted)`
 
 Viktiga loggar: `playthrough-final.log`, `ios-export-final.log`, `xcode-device-final.log`, `xcode-simulator.log`, `xcode-simulator-x86.log`.
 
@@ -209,4 +209,4 @@ Den tidigare spärren som återcentrerade varje drag vid full utzoomning är bor
 
 Signerad ARM64/Debug byggd, strikt signaturkontroll godkänd, installation och start lyckades på Mattias iPhone 16 Pro med iOS 27.0. Skärmbild från telefonen visar pågående spel: 17/40 öppnade rutor, 100 poäng, 1/5 potion, åtta wisps. Ingen uttömmande prestanda-/ljud-/gestkontroll på telefonen har gjorts.
 
-Bygget använder `/Users/mattiaslind/Library/Developer/Xcode/DerivedData/MageSweeper-device` för att undvika filsynkens FinderInfo-attribut som blockerade signering i Dokument. Team/bundle-ID sparade i exportpreset och Xcode-projekt. Loggar: `tree-midpoint-iphone-build-local.log`, `tree-midpoint-iphone-install.log`, `tree-midpoint-iphone-launch.log`.
+Bygget använder `/path/to/DerivedData/MageSweeper-device` för att undvika filsynkens FinderInfo-attribut som blockerade signering i Dokument. Team/bundle-ID sparade i exportpreset och Xcode-projekt. Loggar: `tree-midpoint-iphone-build-local.log`, `tree-midpoint-iphone-install.log`, `tree-midpoint-iphone-launch.log`.

@@ -1,8 +1,9 @@
+import os
 import bpy,json,hashlib,math
 from pathlib import Path
-BASE=Path('/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper');A=BASE/'incoming/ai_assets_v002'
+BASE=Path(os.environ['MAGESWEEPER_PIPELINE']);A=BASE/'incoming/ai_assets_v002'
 d=json.loads((A/'source_checkpoint.json').read_text());assert hashlib.sha256(Path(d['source']).read_bytes()).hexdigest()==d['sha256'],'Original changed'
-old=json.loads(Path('/Users/mattiaslind/Documents/GItHub/MageSweeper/docs/design/asset-audit-2026-09-23/scene-inventory.json').read_text())
+old=json.loads((Path(os.environ.get('MAGESWEEPER_ROOT', '.')) / 'docs/design/asset-audit-2026-09-23/scene-inventory.json').read_text())
 checks=[]
 for o in old['objects']:
  if o['name'].startswith(('Camera_','MeshInstance3D','Witch_ScaleReference','StaffAnchor')):

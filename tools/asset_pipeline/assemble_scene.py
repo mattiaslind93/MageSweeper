@@ -1,7 +1,8 @@
+import os
 import bpy,math,random,json,sys
 from pathlib import Path
 from mathutils import Vector,Matrix
-BASE=Path('/Users/mattiaslind/Insync/mattiaslind93@gmail.com/Google Drive/Pipeline/017_MageSweeper')
+BASE=Path(os.environ['MAGESWEEPER_PIPELINE'])
 AS=BASE/'incoming/ai_assets_v002';OUT=BASE/'model/master/v002/MageSweeper_Master_6x8_v002.blend'
 rng=random.Random(1729)
 s=bpy.context.scene

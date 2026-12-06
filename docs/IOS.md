@@ -3,9 +3,9 @@
 ## Miljö verifierad 2026-09-23
 
 - Godot `4.7.2.stable.official.ed1daf0bf`:
-  `/Users/mattiaslind/Applications/Godot-4.7.2.app`
+  `/path/to/Godot-4.7.2.app`
 - Matchande iOS-exportmall:
-  `/Users/mattiaslind/Library/Application Support/Godot/export_templates/4.7.2.stable/ios.zip`
+  `/path/to/Godot/export_templates/4.7.2.stable/ios.zip`
 - Xcode `27.0 (27A266a)` och iPhoneOS SDK `27.0`.
 - Aktiv utvecklarsökväg: `/Applications/Xcode.app/Contents/Developer`.
 - Befintlig Godot 4.4.1 i `/Applications` är kvar.
@@ -25,13 +25,13 @@ En dry run kontrollerade målmappar, arkivinnehåll och utrymme. Ingen sudo, än
 - Bundle ID `com.mattiaslind.magesweeper` för den fysiska prototypen.
 - Inga insamlade data eller spårning deklareras; spelet använder inte nätverk, kamera eller mikrofon.
 
-Senaste verifierade projektet: `/Users/mattiaslind/Documents/GItHub/MageSweeper/build/ios-final/MageSweeper.xcodeproj`.
+Senaste verifierade projektet: `$MAGESWEEPER_ROOT/build/ios-final/MageSweeper.xcodeproj`.
 
 ## Fysisk iPhone — installerad och startad
 
 Signerad Debug/ARM64-app byggd med Mattias befintliga Apple Development-identitet och automatiskt provisioneringsstöd. Team och bundle-ID ovan är sparade i både exportpreset och det exporterade Xcode-projektet.
 
-Appfil: `/Users/mattiaslind/Library/Developer/Xcode/DerivedData/MageSweeper-device/Build/Products/Debug-iphoneos/MageSweeper.app`. Byggfilerna ligger utanför Dokument eftersom filsynkens FinderInfo-metadata annars återkommer och blockerar kodsignering. Källprojektet ligger kvar på sin vanliga plats.
+Appfil: `/path/to/DerivedData/MageSweeper-device/Build/Products/Debug-iphoneos/MageSweeper.app`. Byggfilerna ligger utanför Dokument eftersom filsynkens FinderInfo-metadata annars återkommer och blockerar kodsignering. Källprojektet ligger kvar på sin vanliga plats.
 
 Installerad och startad på Mattias iPhone 16 Pro (iOS 27.0) efter upplåsning. Developer Mode var redan aktiverat; inga säkerhetsinställningar ändrades. Skärmbild från telefonen visar pågående spel med 17 öppnade rutor, 100 poäng och 1/5 potion. Installations- och startkommandona rapporterade framgång.
 
